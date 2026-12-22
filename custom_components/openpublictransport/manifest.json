@@ -17,9 +17,9 @@
   "issue_tracker": "https://github.com/NerdySoftPaw/openpublictransport/issues",
   "quality_scale": "silver",
   "requirements": [
-    "python-openpublictransport==0.3.6",
+    "git+https://github.com/dragongame/python-openpublictransport@4f0c51870fe98ebe549c69a29eb1c2b8aeafd07d#python-openpublictransport==0.3.6+vbn.1",
     "aiofiles",
     "gtfs-realtime-bindings>=1.0.0"
   ],
-  "version": "2026.12.2"
+  "version": "2026.12.2.1"
 }
